@@ -2,9 +2,9 @@ name: Fetch EOD Stock Prices for TradePulse
 
 on:
 schedule:
-# Runs Mon-Fri at 4:05 PM IST (10:35 UTC) & 5:30 PM IST (12:00 UTC) for official NSE close
-- cron: "35 10 * * 1-5"
-- cron: "0 12 * * 1-5"
+# Mon-Fri at 4:05 PM IST (10:35 UTC) & 5:30 PM IST (12:00 UTC)
+- cron: '35 10 * * 1-5'
+- cron: '0 12 * * 1-5'
 workflow_dispatch:
 
 permissions:
@@ -20,7 +20,7 @@ uses: actions/checkout@v4
   - name: Set up Python
     uses: actions/setup-python@v5
     with:
-      python-version: "3.11"
+      python-version: '3.11'
 
   - name: Install dependencies
     run: pip install --quiet yfinance
@@ -32,10 +32,10 @@ uses: actions/checkout@v4
     run: |
       git config user.name "github-actions[bot]"
       git config user.email "github-actions[bot]@users.noreply.github.com"
-      git add data/eod_prices.json
+      git add -f data/eod_prices.json
       if git diff --staged --quiet; then
         echo "No price changes."
       else
-        git commit -m "chore: update EOD prices ($(date -u +'%Y-%m-%d'))"
+        git commit -m "chore: update EOD prices"
         git push
       fi
