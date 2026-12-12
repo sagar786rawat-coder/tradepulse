@@ -31,6 +31,18 @@ def get_fast_info_val(fi, *keys):
     return None
 
 
+def compute_nse_close_from_15m(day_df):
+    """Estimate NSE official close (3:00-3:30 PM VWAP) when 1d bar is not published yet."""
+    last_half_hr = day_df[day_df.index.strftime("%H:%M") >= "15:00"]
+    if not last_half_hr.empty and "Volume" in last_half_hr.columns:
+        vols = last_half_hr["Volume"].fillna(0)
+        tot_vol = float(vols.sum())
+        if tot_vol > 0:
+            typical = (last_half_hr["High"] + last_half_hr["Low"] + last_half_hr["Close"]) / 3.0
+            return round(float((typical * vols).sum() / tot_vol), 2)
+    return round(float(day_df["Close"].iloc[-1]), 2)
+
+
 def fetch_symbol(symbol):
     for suffix in (".NS", ".BO"):
         try:
@@ -56,7 +68,8 @@ def fetch_symbol(symbol):
                     "close": round(float(row["Close"]), 2),
                 })
 
-            # Layer 2: Merge latest session from 15m intraday data if 1d lags by 1 day
+            # Layer 2: ONLY append if 1d is genuinely missing the latest trading session
+            # NEVER overwrite an existing 1d bar (which already has NSE's official closing price)
             try:
                 intra = ticker.history(period="5d", interval="15m", auto_adjust=False)
                 if intra is not None and not intra.empty:
@@ -65,26 +78,22 @@ def fetch_symbol(symbol):
                         if intra.index.tz is not None:
                             intra.index = intra.index.tz_convert(IST)
                         latest_intra_date = intra.index[-1].strftime("%Y-%m-%d")
-                        day_df = intra[intra.index.strftime("%Y-%m-%d") == latest_intra_date]
-                        if not day_df.empty:
-                            synth = {
-                                "time": int(day_df.index[-1].timestamp() * 1000),
-                                "date": latest_intra_date,
-                                "open": round(float(day_df["Open"].iloc[0]), 2),
-                                "high": round(float(day_df["High"].max()), 2),
-                                "low": round(float(day_df["Low"].min()), 2),
-                                "close": round(float(day_df["Close"].iloc[-1]), 2),
-                            }
-                            if latest_intra_date > candles[-1]["date"]:
-                                candles.append(synth)
-                            elif latest_intra_date == candles[-1]["date"]:
-                                candles[-1]["high"] = max(candles[-1]["high"], synth["high"])
-                                candles[-1]["low"] = min(candles[-1]["low"], synth["low"])
-                                candles[-1]["close"] = synth["close"]
+                        if latest_intra_date > candles[-1]["date"]:
+                            day_df = intra[intra.index.strftime("%Y-%m-%d") == latest_intra_date]
+                            if not day_df.empty:
+                                est_close = compute_nse_close_from_15m(day_df)
+                                candles.append({
+                                    "time": int(day_df.index[-1].timestamp() * 1000),
+                                    "date": latest_intra_date,
+                                    "open": round(float(day_df["Open"].iloc[0]), 2),
+                                    "high": round(float(day_df["High"].max()), 2),
+                                    "low": round(float(day_df["Low"].min()), 2),
+                                    "close": est_close,
+                                })
             except Exception as exc:
                 print(f"[INFO] {symbol}{suffix} 15m fallback skipped: {exc}")
 
-            # Layer 3: Cross-check fast_info for official NSE closing price
+            # Layer 3: ONLY append if BOTH 1d and 15m missed the latest session
             try:
                 fi = ticker.fast_info
                 fi_ltp = get_fast_info_val(fi, "lastPrice", "last_price")
@@ -93,34 +102,28 @@ def fetch_symbol(symbol):
                 fi_high = get_fast_info_val(fi, "dayHigh", "day_high")
                 fi_low = get_fast_info_val(fi, "dayLow", "day_low")
 
-                if fi_ltp is not None:
-                    fi_ltp_r = round(fi_ltp, 2)
-                    # If 1d & 15m both missed the latest session, fast_info previousClose matches candles[-1]
-                    if (
-                        fi_prev is not None
-                        and abs(round(fi_prev, 2) - candles[-1]["close"]) <= 0.05
-                        and abs(fi_ltp_r - candles[-1]["close"]) > 0.02
-                    ):
-                        next_dt = datetime.now(IST)
-                        if next_dt.weekday() == 5:  # Saturday -> Friday
-                            next_dt -= timedelta(days=1)
-                        elif next_dt.weekday() == 6:  # Sunday -> Friday
-                            next_dt -= timedelta(days=2)
-                        next_date = next_dt.strftime("%Y-%m-%d")
-                        if next_date > candles[-1]["date"]:
-                            candles.append({
-                                "time": int(next_dt.replace(hour=15, minute=30, second=0, microsecond=0).timestamp() * 1000),
-                                "date": next_date,
-                                "open": round(fi_open or fi_ltp_r, 2),
-                                "high": round(fi_high or fi_ltp_r, 2),
-                                "low": round(fi_low or fi_ltp_r, 2),
-                                "close": fi_ltp_r,
-                            })
-                    else:
-                        # Refine latest candle close with official lastPrice
-                        candles[-1]["close"] = fi_ltp_r
-                        candles[-1]["high"] = max(candles[-1]["high"], fi_ltp_r)
-                        candles[-1]["low"] = min(candles[-1]["low"], fi_ltp_r)
+                if (
+                    fi_ltp is not None
+                    and fi_prev is not None
+                    and abs(round(fi_prev, 2) - candles[-1]["close"]) <= 0.05
+                    and abs(round(fi_ltp, 2) - candles[-1]["close"]) > 0.02
+                ):
+                    next_dt = datetime.now(IST)
+                    if next_dt.weekday() == 5:
+                        next_dt -= timedelta(days=1)
+                    elif next_dt.weekday() == 6:
+                        next_dt -= timedelta(days=2)
+                    next_date = next_dt.strftime("%Y-%m-%d")
+                    if next_date > candles[-1]["date"]:
+                        fi_ltp_r = round(fi_ltp, 2)
+                        candles.append({
+                            "time": int(next_dt.replace(hour=15, minute=30, second=0, microsecond=0).timestamp() * 1000),
+                            "date": next_date,
+                            "open": round(fi_open or fi_ltp_r, 2),
+                            "high": round(fi_high or fi_ltp_r, 2),
+                            "low": round(fi_low or fi_ltp_r, 2),
+                            "close": fi_ltp_r,
+                        })
             except Exception as exc:
                 print(f"[INFO] {symbol}{suffix} fast_info skipped: {exc}")
 
