@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" class="dark"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TradePulse — Trading Tracker &amp; Execution Journal</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -18,9 +19,9 @@
     };
   </script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <style id="appCustomStyles">
     html, body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
@@ -40,7 +41,7 @@
         <div>
           <div class="flex items-center gap-2">
             <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">TradePulse</h1>
-            <span id="savedStatusBadge" class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Stored: 2 Open · 4 Closed</span>
+            <span id="savedStatusBadge" class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Stored: 0 Open · 0 Closed</span>
           </div>
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Running Trades · Daily 10/20 EMA Charts · R-Trackers · Risk Sizer · Zerodha EOD</p>
         </div>
@@ -49,7 +50,7 @@
       <div class="flex flex-wrap items-center gap-2">
         <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs">
           <span class="text-slate-500 dark:text-slate-400 font-medium">Capital:</span>
-          <input id="startingCapitalInput" type="number" min="1000" step="10000" value="300000" class="w-24 bg-transparent font-mono font-bold text-slate-900 dark:text-white focus:outline-none tabular-nums">
+          <input id="startingCapitalInput" type="number" min="1000" step="10000" value="300000" class="w-24 bg-transparent font-mono font-bold text-slate-900 dark:text-white focus:outline-none tabular-nums" />
         </div>
 
         <button id="currencyToggleBtn" type="button" class="px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 hover:bg-slate-200 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-xs font-mono font-bold">₹ INR</button>
@@ -80,7 +81,7 @@
         <div>
           <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <span>Portfolio Heat, Cash Buffer &amp; Exposure Phase</span>
-            <span id="exposurePhaseBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold border bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30">PHASE 1 · PILOT TEST</span>
+            <span id="exposurePhaseBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold border bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30">PILOT TEST</span>
           </h2>
           <p class="text-xs text-slate-500 dark:text-slate-400">Live downside risk vs. 3% heat ceiling, cash cushion, and market regime filter</p>
         </div>
@@ -88,9 +89,9 @@
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Market Regime:</span>
           <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 border border-slate-200 dark:border-slate-700 text-xs">
-            <button data-regime="green" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Green</button>
-            <button data-regime="yellow" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-bold shadow-sm bg-amber-500 text-slate-950">Yellow</button>
-            <button data-regime="red" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Red</button>
+            <button data-regime="green" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-semibold">Green</button>
+            <button data-regime="yellow" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-semibold">Yellow</button>
+            <button data-regime="red" type="button" class="regime-btn px-2.5 py-1 rounded-lg font-semibold">Red</button>
           </div>
         </div>
       </div>
@@ -106,7 +107,7 @@
           <div>
             <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <span>AI Performance Coach &amp; Edge Lab</span>
-              <span id="aiCoachGradeBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold border bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/35">GRADE B · 72/100</span>
+              <span id="aiCoachGradeBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold border bg-violet-500/15 text-violet-700 dark:text-violet-300 border-violet-500/30">SCORE —</span>
             </h2>
             <p class="text-xs text-slate-500 dark:text-slate-400">Live discipline grade, expectancy, pre-10:30 leak tracker &amp; what-if edge recovery simulator</p>
           </div>
@@ -136,11 +137,28 @@
           <span id="eodSyncStatusText" class="hidden sm:inline-flex items-center px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-[11px] font-mono text-slate-600 dark:text-slate-300">EOD: Setup GitHub</span>
           <button id="syncEodNowBtn" type="button" class="px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-700 dark:text-amber-300 text-xs font-semibold">Sync EOD Prices</button>
           <button id="mergeOpenLotsBtn" type="button" class="hidden px-3 py-1.5 rounded-xl bg-sky-600/15 hover:bg-sky-600/25 border border-sky-500/35 text-sky-700 dark:text-sky-300 text-xs font-semibold">Merge Duplicate Lots</button>
-          <span id="runningUnrealizedBadge" class="font-mono text-xs font-bold px-2.5 py-1.5 rounded-xl border tabular-nums bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30">Live Unrealized: +₹2,905.00</span>
+          <span id="runningUnrealizedBadge" class="font-mono text-xs font-bold px-2.5 py-1.5 rounded-xl border tabular-nums bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30">Live Unrealized: ₹0.00</span>
           <button id="openNewRunningTradeBtn" type="button" class="px-3 py-1.5 rounded-xl bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">+ Add Running Trade</button>
         </div>
       </div>
       <div id="runningTradesGrid" class="p-4 sm:p-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
+    </section>
+
+    <!-- 2B. AFTER STOP-OUT 2-WEEK WATCHLIST -->
+    <section id="stopOutWatchSection" class="rounded-2xl border border-amber-500/25 bg-white dark:bg-slate-900/70 shadow-sm overflow-hidden">
+      <div class="px-4 sm:px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 bg-gradient-to-r from-amber-500/[0.07] to-rose-500/[0.05] flex flex-wrap items-center justify-between gap-2.5">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <span>After Stop-Out 2-Week Watchlist</span>
+            <span id="stopOutSummaryBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold border bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700">0 Tracked</span>
+          </h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Tracks every stopped-out stock for 10 trading days post-exit so you can separate Smart Saves from tight-SL Shakeouts</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="copyStopOutWatchBtn" type="button" class="px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/35 text-amber-700 dark:text-amber-300 text-xs font-semibold">Copy 2W Stop-Out Report</button>
+        </div>
+      </div>
+      <div id="stopOutWatchGrid" class="p-4 sm:p-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5"></div>
     </section>
 
     <!-- 3. INTERACTIVE BUY / SELL EXECUTION CHART -->
@@ -171,7 +189,7 @@
       <div id="chartExecutionStrip" class="px-4 sm:px-5 py-2.5 bg-slate-50/80 dark:bg-slate-950/60 border-b border-slate-200/80 dark:border-slate-800/80 flex flex-wrap items-center gap-2 text-xs"></div>
 
       <div class="relative h-[340px] sm:h-[400px] w-full p-2 sm:p-3">
-        <canvas id="executionCanvas" class="w-full h-full block cursor-crosshair" width="1092" height="480" style="width: 874px; height: 384px;"></canvas>
+        <canvas id="executionCanvas" class="w-full h-full block cursor-crosshair"></canvas>
         <div id="chartTooltip" class="hidden pointer-events-none absolute top-4 left-4 z-10 px-3 py-2 rounded-xl bg-slate-900/95 text-slate-100 border border-slate-700 shadow-xl text-[11px] font-mono space-y-0.5"></div>
       </div>
     </section>
@@ -192,7 +210,7 @@
 
       <div class="p-4 sm:p-5 space-y-5">
         <div id="periodSummaryGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
-        <div class="h-64 w-full"><canvas id="periodChart" width="1063" height="320" style="display: block; box-sizing: border-box; height: 256px; width: 850px;"></canvas></div>
+        <div class="h-64 w-full"><canvas id="periodChart"></canvas></div>
         <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
           <table class="w-full text-xs text-left">
             <thead class="bg-slate-50 dark:bg-slate-950/70 text-slate-500 dark:text-slate-400 uppercase text-[10px] tracking-wider">
@@ -217,19 +235,19 @@
     <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
       <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-4 sm:p-5">
         <h3 class="text-sm font-bold mb-3">Equity Curve (Realized)</h3>
-        <div class="h-56"><canvas id="equityChart" width="1063" height="280" style="display: block; box-sizing: border-box; height: 224px; width: 850px;"></canvas></div>
+        <div class="h-56"><canvas id="equityChart"></canvas></div>
       </div>
       <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-4 sm:p-5">
         <h3 class="text-sm font-bold mb-3">Win vs. Loss Breakdown</h3>
-        <div class="h-56"><canvas id="winLossChart" width="1063" height="280" style="display: block; box-sizing: border-box; height: 224px; width: 850px;"></canvas></div>
+        <div class="h-56"><canvas id="winLossChart"></canvas></div>
       </div>
       <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-4 sm:p-5">
         <h3 class="text-sm font-bold mb-3">Net P&amp;L by Buy Strategy</h3>
-        <div class="h-56"><canvas id="setupChart" width="1063" height="280" style="display: block; box-sizing: border-box; height: 224px; width: 850px;"></canvas></div>
+        <div class="h-56"><canvas id="setupChart"></canvas></div>
       </div>
       <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-4 sm:p-5">
         <h3 class="text-sm font-bold mb-3">Net P&amp;L by Entry Time Window</h3>
-        <div class="h-56"><canvas id="timeWindowChart" width="1063" height="280" style="display: block; box-sizing: border-box; height: 224px; width: 850px;"></canvas></div>
+        <div class="h-56"><canvas id="timeWindowChart"></canvas></div>
       </div>
     </section>
 
@@ -248,7 +266,7 @@
           <button id="exportJsonBtn" type="button" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-xs font-semibold">Backup JSON</button>
           <label class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-xs font-semibold cursor-pointer">
             Import CSV/JSON
-            <input id="importFileInput" type="file" accept=".csv,.json,.txt" class="hidden">
+            <input id="importFileInput" type="file" accept=".csv,.json,.txt" class="hidden" />
           </label>
           <button id="resetDemoBtn" type="button" class="px-2.5 py-1.5 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/25 text-rose-600 dark:text-rose-400 text-xs font-semibold">Reset Demo</button>
         </div>
@@ -256,8 +274,8 @@
 
       <div class="px-4 sm:px-5 py-3 border-b border-slate-200/70 dark:border-slate-800/70 bg-slate-50/60 dark:bg-slate-950/40 flex flex-wrap items-center justify-between gap-2.5">
         <div class="flex flex-wrap items-center gap-2">
-          <input id="searchInput" type="text" placeholder="Search symbol, strategy, basis..." class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs w-56">
-          <select id="setupFilterSelect" class="px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs"><option value="all">All Strategies</option><option value="Breakout (Range / Resistance)">Breakout (Range / Resistance)</option><option value="Pullback to 9/10/20 EMA">Pullback to 9/10/20 EMA</option><option value="Support / Demand Bounce">Support / Demand Bounce</option><option value="Earnings / Volume Momentum">Earnings / Volume Momentum</option><option value="Trend Continuation / Flag">Trend Continuation / Flag</option></select>
+          <input id="searchInput" type="text" placeholder="Search symbol, strategy, basis..." class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs w-56" />
+          <select id="setupFilterSelect" class="px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs"></select>
         </div>
         <div class="inline-flex rounded-xl bg-slate-200/60 dark:bg-slate-800 p-0.5 text-xs">
           <button data-outcome="all" type="button" class="outcome-filter-btn px-2.5 py-1 rounded-lg font-semibold bg-white dark:bg-slate-950 text-slate-900 dark:text-white shadow-sm">All</button>
@@ -299,11 +317,11 @@
       </div>
 
       <form id="tradeForm" class="p-5 overflow-y-auto space-y-4 text-xs">
-        <input id="tradeIdInput" type="hidden">
+        <input id="tradeIdInput" type="hidden" />
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div>
             <label class="block font-semibold mb-1">Symbol (NSE)</label>
-            <input id="symbolInput" required="" placeholder="e.g. BEL" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono uppercase">
+            <input id="symbolInput" required="" placeholder="e.g. BEL" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono uppercase" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Trade Status</label>
@@ -324,15 +342,15 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div>
             <label class="block font-semibold mb-1">Buy Date &amp; Time</label>
-            <input id="buyTimeInput" type="datetime-local" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="buyTimeInput" type="datetime-local" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Buy Price</label>
-            <input id="buyPriceInput" type="number" step="0.01" min="0.01" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="buyPriceInput" type="number" step="0.01" min="0.01" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Quantity</label>
-            <input id="qtyInput" type="number" step="1" min="1" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="qtyInput" type="number" step="1" min="1" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
         </div>
 
@@ -361,37 +379,37 @@
         <div id="openFieldsRow" class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 rounded-xl bg-emerald-500/[0.06] border border-emerald-500/25">
           <div>
             <label class="block font-semibold mb-1 text-emerald-700 dark:text-emerald-300">Live LTP (Current Price)</label>
-            <input id="currentPriceInput" type="number" step="0.01" min="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-emerald-500/30 font-mono">
+            <input id="currentPriceInput" type="number" step="0.01" min="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-emerald-500/30 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Initial Stop-Loss (1R)</label>
-            <input id="stopLossInput" type="number" step="0.01" min="0" placeholder="Required for R:R" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="stopLossInput" type="number" step="0.01" min="0" placeholder="Required for R:R" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Target Price</label>
-            <input id="targetPriceInput" type="number" step="0.01" min="0" placeholder="Optional 2R+ target" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="targetPriceInput" type="number" step="0.01" min="0" placeholder="Optional 2R+ target" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
         </div>
 
         <div id="closedFieldsRow" class="hidden grid-cols-1 sm:grid-cols-3 gap-3 p-3 rounded-xl bg-rose-500/[0.06] border border-rose-500/25">
           <div>
             <label class="block font-semibold mb-1 text-rose-700 dark:text-rose-300">Sell Date &amp; Time</label>
-            <input id="sellTimeInput" type="datetime-local" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-rose-500/30 font-mono">
+            <input id="sellTimeInput" type="datetime-local" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-rose-500/30 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1 text-rose-700 dark:text-rose-300">Sell Price</label>
-            <input id="sellPriceInput" type="number" step="0.01" min="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-rose-500/30 font-mono">
+            <input id="sellPriceInput" type="number" step="0.01" min="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-rose-500/30 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Brokerage &amp; Taxes</label>
-            <input id="feesInput" type="number" step="0.01" min="0" value="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="feesInput" type="number" step="0.01" min="0" value="0" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div>
             <label class="block font-semibold mb-1">Buy Strategy</label>
-            <select id="setupInput" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700"><option value="Breakout (Range / Resistance)">Breakout (Range / Resistance)</option><option value="Pullback to 9/10/20 EMA">Pullback to 9/10/20 EMA</option><option value="Support / Demand Bounce">Support / Demand Bounce</option><option value="Earnings / Volume Momentum">Earnings / Volume Momentum</option><option value="Trend Continuation / Flag">Trend Continuation / Flag</option></select>
+            <select id="setupInput" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700"></select>
           </div>
           <div>
             <label class="block font-semibold mb-1">Plan Followed?</label>
@@ -442,7 +460,7 @@
       </div>
 
       <form id="partialForm" class="p-5 space-y-4 text-xs">
-        <input id="partialTradeIdInput" type="hidden">
+        <input id="partialTradeIdInput" type="hidden" />
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-slate-500 font-semibold">Quick Split:</span>
           <button type="button" data-frac="0.5" class="partial-frac-btn px-3 py-1.5 rounded-lg bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 font-bold">Book 50% (Volatile)</button>
@@ -453,27 +471,27 @@
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block font-semibold mb-1">Sell Qty</label>
-            <input id="partialQtyInput" type="number" min="1" step="1" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="partialQtyInput" type="number" min="1" step="1" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Sell Price</label>
-            <input id="partialPriceInput" type="number" min="0.01" step="0.01" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="partialPriceInput" type="number" min="0.01" step="0.01" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
         </div>
 
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block font-semibold mb-1">Sell Date &amp; Time</label>
-            <input id="partialTimeInput" type="datetime-local" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="partialTimeInput" type="datetime-local" required="" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
           <div>
             <label class="block font-semibold mb-1">Brokerage &amp; DP Fees</label>
-            <input id="partialFeesInput" type="number" min="0" step="0.01" value="25" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="partialFeesInput" type="number" min="0" step="0.01" value="25" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono" />
           </div>
         </div>
 
         <label class="flex items-center gap-2 p-3 rounded-xl bg-emerald-500/[0.07] border border-emerald-500/25 cursor-pointer">
-          <input id="partialMoveBeCheckbox" type="checkbox" checked="" class="rounded">
+          <input id="partialMoveBeCheckbox" type="checkbox" checked="" class="rounded" />
           <span class="font-semibold text-emerald-700 dark:text-emerald-300">Auto-move remaining Stop-Loss to Breakeven (Cost + 0.5%)</span>
         </label>
 
@@ -498,7 +516,7 @@
         <button id="closeOhlcModalBtn" type="button" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">✕</button>
       </div>
       <div class="p-5 space-y-3 text-xs">
-        <input id="ohlcFileInput" type="file" accept=".csv,.txt" class="block w-full text-xs file:mr-3 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:bg-sky-600 file:text-white file:font-semibold">
+        <input id="ohlcFileInput" type="file" accept=".csv,.txt" class="block w-full text-xs file:mr-3 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:bg-sky-600 file:text-white file:font-semibold" />
         <textarea id="ohlcCsvTextarea" rows="7" placeholder="date,open,high,low,close
 2026-10-12,282,288,280,286.5
 2026-10-13,286.5,295,285,294.2" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 font-mono text-[11px]"></textarea>
@@ -539,7 +557,7 @@
           <div class="flex flex-wrap items-center gap-2">
             <label class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold cursor-pointer">
               Upload Zerodha CSV
-              <input id="zerodhaFileInput" type="file" accept=".csv,.txt" class="hidden">
+              <input id="zerodhaFileInput" type="file" accept=".csv,.txt" class="hidden" />
             </label>
             <button id="loadSampleZerodhaBtn" type="button" class="px-3 py-2 rounded-xl bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 font-semibold">Load Sample Daily EOD CSV</button>
           </div>
@@ -548,18 +566,18 @@
               <option value="append">Daily EOD Append (Keep Stored)</option>
               <option value="replace">Replace All Trades (Fresh History)</option>
             </select>
-            <select id="zerodhaDefaultSetup" class="px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"><option value="Breakout (Range / Resistance)">Breakout (Range / Resistance)</option><option value="Pullback to 9/10/20 EMA">Pullback to 9/10/20 EMA</option><option value="Support / Demand Bounce">Support / Demand Bounce</option><option value="Earnings / Volume Momentum">Earnings / Volume Momentum</option><option value="Trend Continuation / Flag">Trend Continuation / Flag</option></select>
+            <select id="zerodhaDefaultSetup" class="px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></select>
           </div>
         </div>
 
         <div class="flex flex-wrap items-center gap-4 text-[11px]">
           <label class="inline-flex items-center gap-1.5">
-            <input id="zerodhaEstChargesChk" type="checkbox" checked="">
+            <input id="zerodhaEstChargesChk" type="checkbox" checked="" />
             <span>Estimate Zerodha charges (~0.11% delivery / ~0.04% intraday)</span>
           </label>
           <label class="inline-flex items-center gap-1.5">
             <span>Default Stop-Loss %:</span>
-            <input id="zerodhaDefaultSlPct" type="number" step="0.5" min="0.5" max="20" value="4" class="w-16 px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono">
+            <input id="zerodhaDefaultSlPct" type="number" step="0.5" min="0.5" max="20" value="4" class="w-16 px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono" />
           </label>
         </div>
 
@@ -601,7 +619,7 @@
       <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 bg-gradient-to-r from-violet-500/10 to-sky-500/10 flex items-center justify-between">
         <div>
           <h3 class="text-base font-bold">Full AI Review Summary</h3>
-          <p class="text-xs text-slate-500 dark:text-slate-400">Auto-detected behavioral flags, live Portfolio Heat, Running Trades &amp; Closed Trades</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Behavioral flags, live Portfolio Heat, Running Trades, 2-Week Post-Stop-Out Watchlist &amp; Closed Trades</p>
         </div>
         <button id="closeAiReviewModalBtn" type="button" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">✕</button>
       </div>
@@ -642,7 +660,7 @@
   </div>
 
   <!-- MODAL 7: GITHUB PAGES SITE & EOD AUTO-PRICE SYNC -->
-  <div id="githubSyncModal" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/75 backdrop-blur-sm hidden">
+  <div id="githubSyncModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/75 backdrop-blur-sm">
     <div class="w-full max-w-3xl max-h-[92vh] rounded-2xl border border-amber-500/30 bg-white dark:bg-slate-900 shadow-2xl flex flex-col overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 bg-gradient-to-r from-amber-500/10 to-emerald-500/10 flex items-center justify-between gap-3">
         <div>
@@ -663,13 +681,13 @@
           </div>
 
           <div class="flex flex-col sm:flex-row gap-2">
-            <input id="eodJsonUrlInput" type="text" placeholder="./data/eod_prices.json or https://raw.githubusercontent.com/user/repo/main/data/eod_prices.json" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono text-xs">
+            <input id="eodJsonUrlInput" type="text" placeholder="./data/eod_prices.json or https://raw.githubusercontent.com/user/repo/main/data/eod_prices.json" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono text-xs" />
             <button id="modalSyncEodBtn" type="button" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold shrink-0">Sync EOD Now</button>
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
             <label class="inline-flex items-center gap-2 cursor-pointer text-slate-700 dark:text-slate-300">
-              <input id="autoSyncEodCheckbox" type="checkbox" checked="" class="rounded">
+              <input id="autoSyncEodCheckbox" type="checkbox" checked="" class="rounded" />
               <span>Auto-fetch EOD prices &amp; daily candles every time site opens</span>
             </label>
             <button id="testDemoEodFeedBtn" type="button" class="px-3 py-1.5 rounded-xl bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 font-semibold">Test with Sample EOD Feed</button>
@@ -1422,6 +1440,7 @@
         renderPortfolioHeatBar(stats);
         renderAiCoach(stats);
         renderRunningTrades(stats);
+        renderStopOutWatchlist(stats);
         renderChartSelectorAndCanvas(stats);
         renderPeriodSection(stats);
         renderAnalyticsCharts(stats);
@@ -1851,6 +1870,200 @@
                 <button data-action="partial" data-id="${t.id}" class="running-action-btn py-1.5 rounded-lg bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-[11px] font-semibold">Partial</button>
                 <button data-action="ai" data-id="${t.id}" class="running-action-btn py-1.5 rounded-lg bg-violet-600/15 hover:bg-violet-600/25 border border-violet-500/30 text-violet-700 dark:text-violet-300 text-[11px] font-bold">AI</button>
                 <button data-action="sell" data-id="${t.id}" class="running-action-btn py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-[11px] font-semibold">Sell</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      /* ---------- 2-WEEK POST-STOP-OUT WATCHLIST ---------- */
+      function buildStopOutWatchlist(stats) {
+        const toDateKey = ms => {
+          const d = new Date(ms);
+          if (isNaN(d.getTime())) return '';
+          return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        };
+
+        const getCandlesForSymbol = trade => {
+          if (Array.isArray(trade.customOhlc) && trade.customOhlc.length >= 2) return trade.customOhlc;
+          const match = state.trades.find(x => x.symbol === trade.symbol && Array.isArray(x.customOhlc) && x.customOhlc.length >= 2);
+          return match ? match.customOhlc : [];
+        };
+
+        const stoppedOutTrades = stats.closedTrades
+          .filter(t => t.netPnl <= 0)
+          .slice(-12)
+          .reverse();
+
+        return stoppedOutTrades.map(t => {
+          const exitDateKey = toDateKey(t.sellMs);
+          const candles = getCandlesForSymbol(t);
+          const afterBars = candles
+            .filter(c => (c.date || toDateKey(c.time)) > exitDateKey)
+            .sort((a, b) => a.time - b.time);
+          const bars2w = afterBars.slice(0, 10);
+          const sellShort = formatDateTimeShort(t.sellTime).split(' · ')[0];
+          const dir = t.side === 'Short' ? -1 : 1;
+          const stopLossPct = t.buyPrice > 0
+            ? ((t.exitPrice - t.buyPrice) / t.buyPrice) * 100 * dir
+            : 0;
+
+          if (!bars2w.length || !(t.exitPrice > 0)) {
+            return {
+              trade: t,
+              sellShort,
+              stopLossPct,
+              trackedDays: 0,
+              hasData: false,
+              verdictCode: 'PENDING',
+              verdictLabel: 'PENDING EOD (Keep in watchlist.txt for 14d & Sync EOD)',
+              verdictShort: 'Pending EOD'
+            };
+          }
+
+          const endClose = Number(bars2w[bars2w.length - 1].close) || t.exitPrice;
+          const maxHigh = Math.max(...bars2w.map(c => Number(c.high) || Number(c.close) || t.exitPrice));
+          const minLow = Math.min(...bars2w.map(c => Number(c.low) || Number(c.close) || t.exitPrice));
+
+          const endMovePct = ((endClose - t.exitPrice) / t.exitPrice) * 100 * dir;
+          const maxFavPct = dir === 1
+            ? ((maxHigh - t.exitPrice) / t.exitPrice) * 100
+            : ((t.exitPrice - minLow) / t.exitPrice) * 100;
+          const maxDropPct = dir === 1
+            ? ((minLow - t.exitPrice) / t.exitPrice) * 100
+            : ((t.exitPrice - maxHigh) / t.exitPrice) * 100;
+
+          const reclaimedBuy = dir === 1 ? maxHigh >= t.buyPrice : minLow <= t.buyPrice;
+
+          let verdictCode = 'FLAT';
+          let verdictLabel = 'SIDEWAYS / FLAT';
+          let verdictShort = 'Sideways';
+          if (endMovePct <= -3 || (maxDropPct <= -5 && endMovePct <= 0)) {
+            verdictCode = 'SAVE';
+            verdictLabel = 'SMART SAVE (Dropped further after SL)';
+            verdictShort = 'Smart Save';
+          } else if (endMovePct >= 5 || (reclaimedBuy && endMovePct >= 2)) {
+            verdictCode = 'SHAKEOUT';
+            verdictLabel = 'SHAKEOUT / REBOUNDED (Check if SL was too tight)';
+            verdictShort = 'Shakeout';
+          } else if (maxFavPct >= 6 && endMovePct < 2) {
+            verdictCode = 'CHOPPY';
+            verdictLabel = 'BOUNCED THEN FADED (Choppy)';
+            verdictShort = 'Bounced & Faded';
+          }
+
+          return {
+            trade: t,
+            sellShort,
+            stopLossPct,
+            trackedDays: bars2w.length,
+            hasData: true,
+            endClose,
+            maxHigh,
+            minLow,
+            endMovePct,
+            maxFavPct,
+            maxDropPct,
+            reclaimedBuy,
+            verdictCode,
+            verdictLabel,
+            verdictShort
+          };
+        });
+      }
+
+      function formatStopOutWatchLines(items) {
+        if (!items.length) return ['None'];
+        const fmtPct = p => `${p >= 0 ? '+' : ''}${p.toFixed(1)}%`;
+        return items.map(item => {
+          const t = item.trade;
+          if (!item.hasData) {
+            return `${t.symbol} | SL Exit ${fmtPrice(t.exitPrice)} (${item.stopLossPct.toFixed(1)}%) on ${item.sellShort} (Buy ${fmtPrice(t.buyPrice)}, Net ${fmtMoney(t.netPnl)}) | Post-Exit: 0/10d tracked yet (Keep in watchlist.txt for 14d & Sync EOD)`;
+          }
+          return `${t.symbol} | SL Exit ${fmtPrice(t.exitPrice)} (${item.stopLossPct.toFixed(1)}%) on ${item.sellShort} (Buy ${fmtPrice(t.buyPrice)}, Net ${fmtMoney(t.netPnl)}) | Tracked ${item.trackedDays}/10d | After: ${fmtPrice(item.endClose)} (${fmtPct(item.endMovePct)}) | 2W High: ${fmtPrice(item.maxHigh)} (${fmtPct(item.maxFavPct)}) | 2W Low: ${fmtPrice(item.minLow)} (${fmtPct(item.maxDropPct)}) | Reclaimed Buy: ${item.reclaimedBuy ? 'YES' : 'NO'} | Verdict: ${item.verdictLabel}`;
+        });
+      }
+
+      function renderStopOutWatchlist(stats) {
+        const items = buildStopOutWatchlist(stats);
+        const badge = document.getElementById('stopOutSummaryBadge');
+        const grid = document.getElementById('stopOutWatchGrid');
+        if (!badge || !grid) return;
+
+        const saves = items.filter(i => i.verdictCode === 'SAVE').length;
+        const shakeouts = items.filter(i => i.verdictCode === 'SHAKEOUT').length;
+        badge.textContent = items.length
+          ? `${items.length} Recent · ${saves} Save${saves === 1 ? '' : 's'} · ${shakeouts} Shakeout${shakeouts === 1 ? '' : 's'}`
+          : '0 Tracked';
+
+        if (!items.length) {
+          grid.innerHTML = `<div class="col-span-full py-6 text-center text-xs text-slate-500">No stopped-out / losing trades to track yet. When a stop-loss hits, it will automatically appear here for 2 weeks (10 trading sessions).</div>`;
+          return;
+        }
+
+        const fmtPct = p => `${p >= 0 ? '+' : ''}${p.toFixed(1)}%`;
+        grid.innerHTML = items.map(item => {
+          const t = item.trade;
+          const badgeMap = {
+            SAVE: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/35',
+            SHAKEOUT: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/35',
+            CHOPPY: 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/35',
+            FLAT: 'bg-slate-200/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700',
+            PENDING: 'bg-slate-200/80 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-300 dark:border-slate-700'
+          };
+          const vCls = badgeMap[item.verdictCode] || badgeMap.FLAT;
+          const pctW = Math.min(100, Math.round((item.trackedDays / 10) * 100));
+
+          return `
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 p-3.5 flex flex-col justify-between gap-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="font-mono text-sm font-bold text-slate-900 dark:text-white">${escapeHtml(t.symbol)}</span>
+                    <span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-600 dark:text-rose-300">SL ${item.stopLossPct.toFixed(1)}%</span>
+                  </div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Exited ${item.sellShort} · Loss <strong class="font-mono text-rose-500">${fmtMoney(t.netPnl)}</strong></div>
+                </div>
+                <span class="px-2 py-0.5 rounded-lg border text-[10px] font-mono font-bold shrink-0 ${vCls}">${item.verdictShort}</span>
+              </div>
+
+              ${item.hasData ? `
+                <div class="grid grid-cols-3 gap-2 text-[11px] font-mono bg-white dark:bg-slate-900 rounded-lg p-2 border border-slate-200/70 dark:border-slate-800">
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-sans">Buy → SL Exit</div>
+                    <div class="font-semibold">${fmtPrice(t.buyPrice)}</div>
+                    <div class="text-[10px] text-rose-500">→ ${fmtPrice(t.exitPrice)}</div>
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-sans">After (${item.trackedDays}d)</div>
+                    <div class="font-bold ${item.endMovePct <= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">${fmtPrice(item.endClose)}</div>
+                    <div class="text-[10px] ${item.endMovePct <= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">${fmtPct(item.endMovePct)}</div>
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-sans">2W Range</div>
+                    <div class="text-[10px] text-emerald-600 dark:text-emerald-400">H ${fmtPrice(item.maxHigh)} (${fmtPct(item.maxFavPct)})</div>
+                    <div class="text-[10px] text-rose-500">L ${fmtPrice(item.minLow)} (${fmtPct(item.maxDropPct)})</div>
+                  </div>
+                </div>
+              ` : `
+                <div class="rounded-lg bg-white dark:bg-slate-900 p-2.5 border border-slate-200/70 dark:border-slate-800 text-[11px] text-slate-500">
+                  Buy <strong class="font-mono text-slate-700 dark:text-slate-200">${fmtPrice(t.buyPrice)}</strong> → SL Exit <strong class="font-mono text-rose-500">${fmtPrice(t.exitPrice)}</strong>. Keep <strong class="font-mono">${escapeHtml(t.symbol)}</strong> in <code class="font-mono">watchlist.txt</code> for 14 days &amp; click <strong>Sync EOD Prices</strong>.
+                </div>
+              `}
+
+              <div class="space-y-1">
+                <div class="flex items-center justify-between text-[10px] font-mono text-slate-500">
+                  <span>2-Week Tracker: ${item.trackedDays}/10 trading days</span>
+                  <span>Reclaimed Buy: <strong class="${item.reclaimedBuy ? 'text-amber-600 dark:text-amber-400' : 'text-emerald-600 dark:text-emerald-400'}">${item.hasData ? (item.reclaimedBuy ? 'YES' : 'NO') : '—'}</strong></span>
+                </div>
+                <div class="h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full ${item.verdictCode === 'SAVE' ? 'bg-emerald-500' : (item.verdictCode === 'SHAKEOUT' ? 'bg-amber-500' : 'bg-sky-500')} transition-all" style="width:${pctW}%"></div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-1.5 pt-0.5">
+                <button data-so-act="chart" data-id="${t.id}" class="stopout-action-btn py-1.5 rounded-lg bg-slate-200/80 dark:bg-slate-800 hover:bg-slate-300/80 dark:hover:bg-slate-700 text-[11px] font-semibold">View Post-SL Chart</button>
+                <button data-so-act="ai" data-id="${t.id}" class="stopout-action-btn py-1.5 rounded-lg bg-violet-600/15 hover:bg-violet-600/25 border border-violet-500/30 text-violet-700 dark:text-violet-300 text-[11px] font-bold">AI Audit</button>
               </div>
             </div>
           `;
@@ -2497,76 +2710,97 @@
         }
 
         if (!suggestions.length) {
-          suggestions.push('Keep repeating this exact checklist: post-10:30 entry, predefined GTT SL, and trailing stops on strong winners.');
+          suggestions.push('Execution followed your system cleanly — replicate this exact patience, sizing, and stop-loss discipline on your next setup.');
         }
 
-        score = Math.max(20, Math.min(100, score));
+        score = Math.max(20, Math.min(100, Math.round(score)));
         const grade = score >= 90 ? 'A+' : score >= 82 ? 'A' : score >= 72 ? 'B' : score >= 60 ? 'C' : 'D';
-        const gradeCls = grade.startsWith('A') ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 border-emerald-500/40' : grade === 'B' ? 'bg-sky-500/15 text-sky-600 dark:text-sky-300 border-sky-500/40' : 'bg-rose-500/15 text-rose-600 dark:text-rose-300 border-rose-500/40';
+        const gradeCls = grade.startsWith('A')
+          ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/35'
+          : (grade === 'B' ? 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/35' : 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/35');
 
-        document.getElementById('tradeDiagHeader').textContent = `${t.isOpen ? 'Live Running AI Audit' : 'Post-Sell AI Diagnostic'} · ${t.symbol} (${curPos + 1}/${orderedIds.length})`;
-        document.getElementById('tradeDiagSubheader').textContent = `${t.setup} · Bought ${formatDateTimeShort(t.buyTime)}${t.isOpen ? ` · Running (${formatDuration(t.holdMs)})` : ` → Sold ${formatDateTimeShort(t.sellTime)}`}`;
+        document.getElementById('tradeDiagHeader').textContent = `${t.isOpen ? 'Live Running' : 'Post-Sell'} AI Diagnostic · ${t.symbol}`;
+        document.getElementById('tradeDiagSubheader').textContent = `${t.setup} · Bought ${formatDateTimeShort(t.buyTime)}${t.isOpen ? ' (Running)' : ` → Sold ${formatDateTimeShort(t.sellTime)}`} · Hold ${formatDuration(t.holdMs)}`;
 
-        const quickChips = t.isOpen
-          ? ['Holding GTT SL patiently', 'Waiting for +1.5R BE', 'Trailing 10 EMA at 3:15 PM', 'Entered too early pre-10:30']
-          : ['Followed plan cleanly', 'Respected GTT Stop-Loss', 'Moved SL to BE too early', 'Chased FOMO entry'];
+        const pnlCls = t.netPnl >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
+        const quickChips = [
+          'Respected GTT SL cleanly',
+          'Tight SL caused shakeout',
+          'Waited for 3:10 PM close',
+          'Booked partial at +2R',
+          'Chased midday / oversized'
+        ];
 
         document.getElementById('tradeDiagBody').innerHTML = `
-          <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/70 p-3.5 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <div class="w-12 h-12 rounded-2xl border-2 flex items-center justify-center font-mono text-xl font-black ${gradeCls}">${grade}</div>
+              <div class="px-3 py-1.5 rounded-xl border font-mono text-sm font-extrabold ${gradeCls}">GRADE ${grade} · ${score}/100</div>
               <div>
-                <div class="font-bold text-sm">${t.isOpen ? 'Live Execution Score' : 'Execution Score'}: ${score}/100</div>
-                <div class="text-slate-500">Hold: ${formatDuration(t.holdMs)} · R-Multiple: ${t.rMultiple !== null ? (t.rMultiple >= 0 ? '+' : '') + t.rMultiple.toFixed(2) + 'R' : 'N/A'} · Size: ${posPct.toFixed(1)}%</div>
+                <div class="font-mono font-bold text-sm text-slate-900 dark:text-white">${escapeHtml(t.symbol)} <span class="text-[11px] font-normal text-slate-500">(${t.qty} qty · ${fmtMoney(t.capitalUsed)})</span></div>
+                <div class="text-[11px] text-slate-500">Buy ${fmtPrice(t.buyPrice)} → ${t.isOpen ? 'LTP' : 'Sell'} ${fmtPrice(t.exitPrice)} · SL ${t.stopLoss ? fmtPrice(t.stopLoss) : 'None'}</div>
               </div>
             </div>
             <div class="text-right font-mono">
-              <div class="text-lg font-extrabold ${t.netPnl >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">${fmtMoney(t.netPnl, true)}</div>
-              <div class="text-[11px] text-slate-500">${fmtPrice(t.buyPrice)} → ${fmtPrice(t.exitPrice)} (${t.qty} qty)</div>
+              <div class="text-base font-extrabold tabular-nums ${pnlCls}">${fmtMoney(t.netPnl, true)}</div>
+              <div class="text-[11px] ${pnlCls}">${t.returnPct >= 0 ? '+' : ''}${t.returnPct.toFixed(2)}%${t.rMultiple !== null ? ` · ${t.rMultiple >= 0 ? '+' : ''}${t.rMultiple.toFixed(2)}R` : ''}</div>
             </div>
           </div>
 
           <div class="space-y-2">
-            <h4 class="font-bold text-slate-900 dark:text-white">Diagnostic Breakdown</h4>
+            <div class="font-bold text-slate-900 dark:text-white">Execution Findings</div>
             ${findings.map(f => {
-              const cls = f.type === 'good' ? 'border-emerald-500/30 bg-emerald-500/[0.06] text-emerald-700 dark:text-emerald-300' : f.type === 'warn' ? 'border-rose-500/30 bg-rose-500/[0.06] text-rose-700 dark:text-rose-300' : 'border-amber-500/30 bg-amber-500/[0.06] text-amber-700 dark:text-amber-300';
-              return `<div class="p-3 rounded-xl border ${cls}"><div class="font-bold">${escapeHtml(f.title)}</div><div class="mt-0.5 text-slate-700 dark:text-slate-300">${escapeHtml(f.msg)}</div></div>`;
+              const cls = f.type === 'good'
+                ? 'border-emerald-500/30 bg-emerald-500/[0.06] text-emerald-800 dark:text-emerald-200'
+                : (f.type === 'warn'
+                  ? 'border-rose-500/30 bg-rose-500/[0.06] text-rose-800 dark:text-rose-200'
+                  : 'border-sky-500/30 bg-sky-500/[0.06] text-sky-800 dark:text-sky-200');
+              const icon = f.type === 'good' ? '✓' : (f.type === 'warn' ? '⚠' : 'ℹ');
+              return `
+                <div class="rounded-xl border px-3 py-2 ${cls}">
+                  <div class="font-bold">${icon} ${escapeHtml(f.title)}</div>
+                  <div class="text-[11px] opacity-90 mt-0.5">${escapeHtml(f.msg)}</div>
+                </div>
+              `;
             }).join('')}
           </div>
 
-          <div class="p-3.5 rounded-xl border border-violet-500/30 bg-violet-500/[0.06] space-y-1.5">
-            <h4 class="font-bold text-violet-700 dark:text-violet-300">${t.isOpen ? 'Next Mechanical Action' : 'Actionable Suggestions for Your Next Trade'}</h4>
-            <ul class="list-disc pl-5 space-y-1 text-slate-700 dark:text-slate-200">${suggestions.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ul>
+          <div class="rounded-xl border border-violet-500/30 bg-violet-500/[0.06] p-3.5 space-y-1.5">
+            <div class="font-bold text-violet-700 dark:text-violet-300">Actionable Coaching Rules</div>
+            <ul class="list-disc pl-4 space-y-1 text-slate-700 dark:text-slate-200">
+              ${suggestions.map(s => `<li>${escapeHtml(s)}</li>`).join('')}
+            </ul>
           </div>
 
-          <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <h4 class="font-bold text-slate-900 dark:text-white">Trade Notes &amp; 1-Line Lesson</h4>
-              <span class="text-[10px] text-slate-400">Saved directly to journal</span>
-            </div>
-            <p class="text-[11px] text-slate-600 dark:text-slate-300 italic">${t.notes ? escapeHtml(t.notes) : 'No buy basis or lesson logged yet.'}</p>
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 space-y-2">
+            <div class="font-bold text-slate-900 dark:text-white">Log 1-Line Lesson to Journal</div>
             <div class="flex flex-wrap gap-1.5">
-              ${quickChips.map(ch => `<button type="button" data-chip="${escapeHtml(ch)}" class="diag-chip-btn px-2 py-1 rounded-lg bg-slate-200/70 dark:bg-slate-800 hover:bg-violet-500/20 text-[10px] font-semibold">+ ${escapeHtml(ch)}</button>`).join('')}
+              ${quickChips.map(ch => `<button type="button" data-chip="${escapeHtml(ch)}" class="diag-chip-btn px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-violet-500/15 border border-slate-200 dark:border-slate-700 text-[11px] font-medium">${escapeHtml(ch)}</button>`).join('')}
             </div>
             <div class="flex gap-2">
-              <input id="diagLessonInput" type="text" placeholder="Type a 1-line lesson to append to this trade..." class="flex-1 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs" />
-              <button id="saveDiagLessonBtn" type="button" class="px-3.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold shrink-0">Save Lesson</button>
+              <input id="diagLessonInput" type="text" placeholder="Write 1-line lesson to remember..." class="flex-1 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-xs" />
+              <button id="saveDiagLessonBtn" type="button" class="px-3.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold text-xs">Save Lesson</button>
             </div>
+            ${t.notes ? `<div class="text-[11px] text-slate-500 pt-1"><strong>Saved Notes:</strong> ${escapeHtml(t.notes)}</div>` : ''}
           </div>
         `;
 
         state.activeDiagText = [
-          `=== ${t.isOpen ? 'LIVE RUNNING AI AUDIT' : 'POST-SELL AI DIAGNOSTIC'}: ${t.symbol} (Grade ${grade}, ${score}/100) ===`,
-          `Buy: ${fmtPrice(t.buyPrice)} @ ${formatDateTimeShort(t.buyTime)} -> ${t.isOpen ? 'LTP' : 'Sell'}: ${fmtPrice(t.exitPrice)} | Qty: ${t.qty} (${posPct.toFixed(1)}% cap)`,
-          `${t.isOpen ? 'Unrealized' : 'Net'} P&L: ${fmtMoney(t.netPnl, true)} (${t.returnPct.toFixed(2)}%) | R: ${t.rMultiple !== null ? t.rMultiple.toFixed(2) + 'R' : 'N/A'} | Strategy: ${t.setup}`,
-          'Findings:', ...findings.map(f => `- ${f.title}: ${f.msg}`),
-          'Suggestions:', ...suggestions.map(s => `- ${s}`)
+          `=== TRADEPULSE AI DIAGNOSTIC: ${t.symbol} (${t.isOpen ? 'RUNNING' : 'CLOSED'}) ===`,
+          `Grade: ${grade} (${score}/100) | Strategy: ${t.setup}`,
+          `Buy: ${fmtPrice(t.buyPrice)} @ ${formatDateTimeShort(t.buyTime)} | ${t.isOpen ? 'LTP' : 'Sell'}: ${fmtPrice(t.exitPrice)}${t.isOpen ? '' : ' @ ' + formatDateTimeShort(t.sellTime)} | Qty: ${t.qty}`,
+          `P&L: ${fmtMoney(t.netPnl, true)} (${t.returnPct >= 0 ? '+' : ''}${t.returnPct.toFixed(2)}%${t.rMultiple !== null ? ', ' + (t.rMultiple >= 0 ? '+' : '') + t.rMultiple.toFixed(2) + 'R' : ''})`,
+          '',
+          'Findings:',
+          ...findings.map(f => `- ${f.title}: ${f.msg}`),
+          '',
+          'Coaching:',
+          ...suggestions.map(s => `- ${s}`)
         ].join('\n');
 
         document.getElementById('tradeDiagModal').classList.remove('hidden');
       }
 
-      /* ---------- FULL PORTFOLIO AI REVIEW (INCLUDES RUNNING TRADES & HEAT) ---------- */
+      /* ---------- FULL PORTFOLIO AI REVIEW (INCLUDES RUNNING TRADES, HEAT & 2-WEEK POST-STOP-OUT WATCHLIST) ---------- */
       function openFullAiReviewModal() {
         const s = computeAnalytics();
         const flags = [];
@@ -2588,6 +2822,8 @@
           ? s.openTrades.map(t => `${t.symbol} | Buy ${fmtPrice(t.buyPrice)} @ ${formatDateTimeShort(t.buyTime)} | Qty ${t.qty} (${fmtMoney(t.capitalUsed)}) | LTP ${fmtPrice(t.exitPrice)} | SL ${t.stopLoss ? fmtPrice(t.stopLoss) : 'NONE'} | Active Risk ${fmtMoney(t.activeRisk)} | Live ${fmtMoney(t.netPnl, true)} (${t.rMultiple !== null ? (t.rMultiple >= 0 ? '+' : '') + t.rMultiple.toFixed(2) + 'R' : 'N/A'}) | ${t.setup}`)
           : ['None'];
 
+        const stopOutWatchLines = formatStopOutWatchLines(buildStopOutWatchlist(s));
+
         const lines = [
           'Please review my TradePulse trading journal summary below and give me actionable rules to improve.',
           '',
@@ -2604,6 +2840,9 @@
           '',
           '--- CURRENT RUNNING TRADES ---',
           ...runningLines,
+          '',
+          '--- AFTER STOP-OUT 2-WEEK WATCHLIST (10 TRADING DAYS POST-EXIT) ---',
+          ...stopOutWatchLines,
           '',
           '--- RECENT CLOSED TRADES ---',
           ...(s.closedTrades.length
@@ -2842,6 +3081,7 @@
           if (!t.manualOhlc && Array.isArray(info.ohlc) && info.ohlc.length >= 2) {
             t.customOhlc = info.ohlc.map(c => ({
               time: Number(c.time) || new Date(c.date).getTime(),
+              date: c.date || null,
               open: Number(c.open), high: Number(c.high), low: Number(c.low), close: Number(c.close)
             })).filter(c => Number.isFinite(c.time) && Number.isFinite(c.close));
             t.eodAsOf = info.asOf || payload.updatedAt || 'EOD';
@@ -2901,7 +3141,7 @@
           const m = clone.querySelector(`#${id}`);
           if (m && !m.classList.contains('hidden')) m.classList.add('hidden');
         });
-        ['toastContainer', 'kpiGrid', 'portfolioHeatMetrics', 'aiCoachMetricsGrid', 'aiCoachInsightsBox', 'runningTradesGrid', 'tradeTableBody', 'periodTableBody', 'periodTableFoot', 'periodSummaryGrid', 'chartTradeSelect', 'chartExecutionStrip'].forEach(id => {
+        ['toastContainer', 'kpiGrid', 'portfolioHeatMetrics', 'aiCoachMetricsGrid', 'aiCoachInsightsBox', 'runningTradesGrid', 'stopOutWatchGrid', 'tradeTableBody', 'periodTableBody', 'periodTableFoot', 'periodSummaryGrid', 'chartTradeSelect', 'chartExecutionStrip'].forEach(id => {
           const el = clone.querySelector(`#${id}`);
           if (el) el.innerHTML = '';
         });
@@ -3215,6 +3455,33 @@
           openFullAiReviewModal();
           copyTextToClipboard(document.getElementById('aiReviewTextarea').value);
           showToast('Opened & copied full AI Review summary!', 'success');
+        });
+
+        // After Stop-Out 2-Week Watchlist actions
+        document.getElementById('stopOutWatchGrid').addEventListener('click', e => {
+          const btn = e.target.closest('.stopout-action-btn');
+          if (!btn) return;
+          const tr = state.trades.find(t => t.id === btn.dataset.id);
+          if (!tr) return;
+          if (btn.dataset.soAct === 'chart') {
+            state.activeTradeId = tr.id;
+            state.chartScope = 'single';
+            renderAll();
+            document.getElementById('chartSection').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else if (btn.dataset.soAct === 'ai') {
+            openSingleTradeDiagnostic(tr.id);
+          }
+        });
+        document.getElementById('copyStopOutWatchBtn').addEventListener('click', () => {
+          const stats = computeAnalytics();
+          const lines = [
+            'Please review my TradePulse 2-Week After-Stop-Out Watchlist below and tell me which exits were smart saves vs. shakeouts, and what I did wrong:',
+            '',
+            '--- AFTER STOP-OUT 2-WEEK WATCHLIST (10 TRADING DAYS POST-EXIT) ---',
+            ...formatStopOutWatchLines(buildStopOutWatchlist(stats))
+          ];
+          copyTextToClipboard(lines.join('\n'));
+          showToast('Copied 2-Week Stop-Out Watchlist report!', 'success');
         });
 
         // Film-review Prev/Next & 1-Line Lesson Saver inside Diagnostic Modal (Upgrade #5)
@@ -3650,5 +3917,5 @@
       else initApp();
     })();
   </script>
-
-</body></html>
+</body>
+</html>
