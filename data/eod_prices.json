@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30 23:28 IST",
+  "updatedAt": "2026-12-31 00:20 IST",
   "count": 25,
   "prices": {
     "ACUTAAS": {
       "symbol": "ACUTAAS",
       "exchange": "NSE",
-      "ltp": 4200.0,
+      "ltp": 4225.58,
       "prevClose": 4468.3,
-      "changePct": -6.0,
+      "changePct": -5.43,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -491,21 +491,21 @@
           "close": 4468.3
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 4479.9,
+          "open": 4468.0,
           "high": 4533.3,
-          "low": 4161.3,
-          "close": 4200.0
+          "low": 4162.3,
+          "close": 4225.58
         }
       ]
     },
     "APEX": {
       "symbol": "APEX",
       "exchange": "NSE",
-      "ltp": 318.4,
+      "ltp": 318.57,
       "prevClose": 334.25,
-      "changePct": -4.74,
+      "changePct": -4.69,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -989,21 +989,21 @@
           "close": 334.25
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 335.5,
+          "open": 335.6,
           "high": 339.9,
-          "low": 316.65,
-          "close": 318.4
+          "low": 316.95,
+          "close": 318.57
         }
       ]
     },
     "COFORGE": {
       "symbol": "COFORGE",
       "exchange": "NSE",
-      "ltp": 2291.0,
+      "ltp": 2297.23,
       "prevClose": 2248.0,
-      "changePct": 1.91,
+      "changePct": 2.19,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -1487,21 +1487,21 @@
           "close": 2248.0
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 2245.0,
-          "high": 2310.0,
+          "open": 2248.8,
+          "high": 2308.7,
           "low": 2230.4,
-          "close": 2291.0
+          "close": 2297.23
         }
       ]
     },
     "CUPID": {
       "symbol": "CUPID",
       "exchange": "NSE",
-      "ltp": 292.05,
+      "ltp": 295.52,
       "prevClose": 379.3,
-      "changePct": -23.0,
+      "changePct": -22.09,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -1985,21 +1985,21 @@
           "close": 379.3
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 379.8,
-          "high": 381.85,
+          "open": 379.5,
+          "high": 381.8,
           "low": 273.0,
-          "close": 292.05
+          "close": 295.52
         }
       ]
     },
     "EIMCOELECO": {
       "symbol": "EIMCOELECO",
       "exchange": "NSE",
-      "ltp": 2919.6,
+      "ltp": 2918.8,
       "prevClose": 2976.2,
-      "changePct": -1.9,
+      "changePct": -1.93,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -2483,21 +2483,21 @@
           "close": 2976.2
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 2991.1,
-          "high": 3024.9,
+          "open": 2977.0,
+          "high": 3022.0,
           "low": 2910.0,
-          "close": 2919.6
+          "close": 2918.8
         }
       ]
     },
     "ENTERO": {
       "symbol": "ENTERO",
       "exchange": "NSE",
-      "ltp": 1671.2,
+      "ltp": 1671.0,
       "prevClose": 1683.3,
-      "changePct": -0.72,
+      "changePct": -0.73,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -2981,21 +2981,21 @@
           "close": 1683.3
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1683.5,
+          "open": 1684.9,
           "high": 1690.0,
-          "low": 1626.9,
-          "close": 1671.2
+          "low": 1629.9,
+          "close": 1671.0
         }
       ]
     },
     "GABRIEL": {
       "symbol": "GABRIEL",
       "exchange": "NSE",
-      "ltp": 1531.4,
+      "ltp": 1524.74,
       "prevClose": 1480.7,
-      "changePct": 3.42,
+      "changePct": 2.97,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -3479,21 +3479,21 @@
           "close": 1480.7
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1487.0,
-          "high": 1543.6,
+          "open": 1483.5,
+          "high": 1539.7,
           "low": 1450.0,
-          "close": 1531.4
+          "close": 1524.74
         }
       ]
     },
     "HPL": {
       "symbol": "HPL",
       "exchange": "NSE",
-      "ltp": 264.43,
+      "ltp": 264.47,
       "prevClose": 277.76,
-      "changePct": -4.8,
+      "changePct": -4.78,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -3977,21 +3977,21 @@
           "close": 277.76
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
           "open": 277.1,
           "high": 281.0,
-          "low": 263.12,
-          "close": 264.43
+          "low": 263.24,
+          "close": 264.47
         }
       ]
     },
     "ICIL": {
       "symbol": "ICIL",
       "exchange": "NSE",
-      "ltp": 666.45,
+      "ltp": 666.51,
       "prevClose": 679.75,
-      "changePct": -1.96,
+      "changePct": -1.95,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -4475,12 +4475,12 @@
           "close": 679.75
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
           "open": 679.8,
           "high": 688.3,
-          "low": 658.05,
-          "close": 666.45
+          "low": 659.75,
+          "close": 666.51
         }
       ]
     },
@@ -4505,9 +4505,9 @@
     "KDDL": {
       "symbol": "KDDL",
       "exchange": "NSE",
-      "ltp": 4301.0,
+      "ltp": 4303.94,
       "prevClose": 4408.7,
-      "changePct": -2.44,
+      "changePct": -2.38,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -4991,12 +4991,12 @@
           "close": 4408.7
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
           "open": 4430.8,
-          "high": 4490.0,
-          "low": 4260.0,
-          "close": 4301.0
+          "high": 4485.1,
+          "low": 4266.4,
+          "close": 4303.94
         }
       ]
     },
@@ -5489,7 +5489,7 @@
           "close": 43.22
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
           "open": 43.4,
           "high": 43.8,
@@ -5519,9 +5519,9 @@
     "MMFL": {
       "symbol": "MMFL",
       "exchange": "NSE",
-      "ltp": 681.5,
+      "ltp": 682.93,
       "prevClose": 718.3,
-      "changePct": -5.12,
+      "changePct": -4.92,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -6005,21 +6005,21 @@
           "close": 718.3
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 716.0,
+          "open": 710.95,
           "high": 719.35,
-          "low": 676.6,
-          "close": 681.5
+          "low": 679.85,
+          "close": 682.93
         }
       ]
     },
     "MOLBIO": {
       "symbol": "MOLBIO",
       "exchange": "NSE",
-      "ltp": 1448.2,
+      "ltp": 1447.03,
       "prevClose": 1453.8,
-      "changePct": -0.39,
+      "changePct": -0.47,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -6503,21 +6503,21 @@
           "close": 1453.8
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1460.0,
-          "high": 1478.4,
-          "low": 1415.5,
-          "close": 1448.2
+          "open": 1465.0,
+          "high": 1466.7,
+          "low": 1416.8,
+          "close": 1447.03
         }
       ]
     },
     "NELCAST": {
       "symbol": "NELCAST",
       "exchange": "NSE",
-      "ltp": 180.43,
+      "ltp": 180.94,
       "prevClose": 189.31,
-      "changePct": -4.69,
+      "changePct": -4.42,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -7001,21 +7001,21 @@
           "close": 189.31
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 190.26,
-          "high": 192.26,
-          "low": 177.65,
-          "close": 180.43
+          "open": 191.97,
+          "high": 192.25,
+          "low": 178.57,
+          "close": 180.94
         }
       ]
     },
     "PARAGMILK": {
       "symbol": "PARAGMILK",
       "exchange": "NSE",
-      "ltp": 337.65,
+      "ltp": 337.27,
       "prevClose": 352.1,
-      "changePct": -4.1,
+      "changePct": -4.21,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -7499,21 +7499,21 @@
           "close": 352.1
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 354.8,
-          "high": 358.7,
-          "low": 335.0,
-          "close": 337.65
+          "open": 351.0,
+          "high": 357.5,
+          "low": 335.15,
+          "close": 337.27
         }
       ]
     },
     "PATELENG": {
       "symbol": "PATELENG",
       "exchange": "NSE",
-      "ltp": 23.77,
+      "ltp": 23.86,
       "prevClose": 24.72,
-      "changePct": -3.84,
+      "changePct": -3.48,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -7997,21 +7997,21 @@
           "close": 24.72
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 24.65,
+          "open": 24.75,
           "high": 24.95,
-          "low": 23.33,
-          "close": 23.77
+          "low": 23.45,
+          "close": 23.86
         }
       ]
     },
     "PVRINOX": {
       "symbol": "PVRINOX",
       "exchange": "NSE",
-      "ltp": 1616.3,
+      "ltp": 1615.29,
       "prevClose": 1577.5,
-      "changePct": 2.46,
+      "changePct": 2.4,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -8495,21 +8495,21 @@
           "close": 1577.5
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1577.5,
-          "high": 1635.0,
-          "low": 1575.1,
-          "close": 1616.3
+          "open": 1579.4,
+          "high": 1632.2,
+          "low": 1579.4,
+          "close": 1615.29
         }
       ]
     },
     "SHADOWFAX": {
       "symbol": "SHADOWFAX",
       "exchange": "NSE",
-      "ltp": 335.1,
+      "ltp": 334.88,
       "prevClose": 322.25,
-      "changePct": 3.99,
+      "changePct": 3.92,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -8993,21 +8993,21 @@
           "close": 322.25
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 325.0,
-          "high": 337.2,
-          "low": 317.2,
-          "close": 335.1
+          "open": 320.0,
+          "high": 337.0,
+          "low": 320.0,
+          "close": 334.88
         }
       ]
     },
     "SYMBIOTEC": {
       "symbol": "SYMBIOTEC",
       "exchange": "NSE",
-      "ltp": 1737.2,
+      "ltp": 1737.07,
       "prevClose": 1767.6,
-      "changePct": -1.72,
+      "changePct": -1.73,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -9491,21 +9491,21 @@
           "close": 1767.6
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1764.0,
-          "high": 1772.8,
-          "low": 1715.6,
-          "close": 1737.2
+          "open": 1769.2,
+          "high": 1772.0,
+          "low": 1717.8,
+          "close": 1737.07
         }
       ]
     },
     "TFCILTD": {
       "symbol": "TFCILTD",
       "exchange": "NSE",
-      "ltp": 124.87,
+      "ltp": 125.93,
       "prevClose": 155.66,
-      "changePct": -19.78,
+      "changePct": -19.1,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -9989,21 +9989,21 @@
           "close": 155.66
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 156.47,
-          "high": 158.43,
+          "open": 156.63,
+          "high": 158.04,
           "low": 124.53,
-          "close": 124.87
+          "close": 125.93
         }
       ]
     },
     "TONBO": {
       "symbol": "TONBO",
       "exchange": "NSE",
-      "ltp": 1680.8,
+      "ltp": 1684.11,
       "prevClose": 1713.4,
-      "changePct": -1.9,
+      "changePct": -1.71,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -10367,21 +10367,21 @@
           "close": 1713.4
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1711.5,
-          "high": 1720.0,
+          "open": 1701.0,
+          "high": 1719.9,
           "low": 1638.0,
-          "close": 1680.8
+          "close": 1684.11
         }
       ]
     },
     "UNIMECH": {
       "symbol": "UNIMECH",
       "exchange": "NSE",
-      "ltp": 1953.5,
+      "ltp": 1957.63,
       "prevClose": 1912.6,
-      "changePct": 2.14,
+      "changePct": 2.35,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -10865,21 +10865,21 @@
           "close": 1912.6
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 1920.0,
-          "high": 2007.9,
+          "open": 1911.0,
+          "high": 2006.4,
           "low": 1911.0,
-          "close": 1953.5
+          "close": 1957.63
         }
       ]
     },
     "ZAGGLE": {
       "symbol": "ZAGGLE",
       "exchange": "NSE",
-      "ltp": 154.59,
+      "ltp": 154.63,
       "prevClose": 160.22,
-      "changePct": -3.51,
+      "changePct": -3.49,
       "asOf": "2026-12-30",
       "ohlc": [
         {
@@ -11363,12 +11363,12 @@
           "close": 160.22
         },
         {
-          "time": 1798569000000,
+          "time": 1798623900000,
           "date": "2026-12-30",
-          "open": 159.5,
-          "high": 160.96,
-          "low": 152.98,
-          "close": 154.59
+          "open": 159.15,
+          "high": 160.5,
+          "low": 153.57,
+          "close": 154.63
         }
       ]
     }
